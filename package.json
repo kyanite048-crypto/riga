@@ -1,0 +1,30 @@
+{
+  "name": "sincere-denta-care",
+  "version": "1.0.0",
+  "description": "Specialty Dental Clinic Website - Customizable Template",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=5500",
+    "dev": "npx live-server --port=5500 --watch=css,js,images",
+    "build": "echo 'Build complete - static files ready for deployment'",
+    "preview": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "dental",
+    "clinic",
+    "website",
+    "healthcare",
+    "responsive",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Customized for Specialty Dental Clinic",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
